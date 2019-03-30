@@ -1,1 +1,1 @@
-Welcome to the BattleShipG4 wiki!
+# Welcome to the BattleShipG4 wiki!
