@@ -25,7 +25,7 @@ Player assign their ships on a board and face against an oppenent. Player could 
 ![ScoreScreen](https://user-images.githubusercontent.com/37761164/55458250-0935b380-561f-11e9-8783-923036fdd948.jpg)
 4. Setup screen
 ![SetupScreen](https://user-images.githubusercontent.com/37761164/55458252-0935b380-561f-11e9-9b93-409e5c93d693.jpg)
-5. Explosion when hit
+5. Explosion when hit <br/>
 ![Explosioin](https://user-images.githubusercontent.com/37761164/55458273-1c488380-561f-11e9-8047-f72303854716.png)
 
 ## Gameplay
