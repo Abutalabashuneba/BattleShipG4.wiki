@@ -1,15 +1,15 @@
 ## Coding Standard 
-* use PascalCasing for class names and method names
+* use PascalCasing for class names and method names <br/>
 ![](https://user-images.githubusercontent.com/48543827/55631907-ae04ec00-57eb-11e9-94f3-8c2973265a2a.PNG)
-* use camelCasing for method arguments and local variables
+* use camelCasing for method arguments and local variables <br/>
 ![](https://user-images.githubusercontent.com/48543827/55631908-ae9d8280-57eb-11e9-8cf7-cf6f89722a55.PNG)
-* use predefined type names instead of system type name like Int 16, Single, UInt64, etc
+* use predefined type names instead of system type name like Int 16, Single, UInt64, etc <br/>
 ![](https://user-images.githubusercontent.com/48543827/55631909-ae9d8280-57eb-11e9-960d-7d8126385ed2.PNG)
-* use noun or noun phrases to name a class
+* use noun or noun phrases to name a class <br/>
 ![](https://user-images.githubusercontent.com/48543827/55631911-ae9d8280-57eb-11e9-871b-dddd2f9ded9c.PNG)
-* vertically align curly brackets
+* vertically align curly brackets <br/>
 ![](https://user-images.githubusercontent.com/48543827/55631912-af361900-57eb-11e9-8e26-e4a89bf8bdf9.PNG)
-* declare all member variables at the top of a class, with static variables at very top
+* declare all member variables at the top of a class, with static variables at very top <br/>
 ![](https://user-images.githubusercontent.com/48543827/55631913-af361900-57eb-11e9-9f57-5adcbb4e7637.PNG)
 
 ## Functional issues
@@ -60,6 +60,8 @@ BattleShipG4\src\Model
 ## Resource not being used
 
 ## Tools for converting
+ICSharp Code Converter <br/>
+https://codeconverter.icsharpcode.net/
 
 ## Bugs
 * The selected position is different from what actually clicked.
