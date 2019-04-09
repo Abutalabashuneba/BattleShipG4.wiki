@@ -62,8 +62,15 @@ ICSharp Code Converter <br/>
 https://codeconverter.icsharpcode.net/
 
 ## Bugs/Functional issues
-* The selected position is different from what actually clicked.
+* The selected position is 3 row different from what actually clicked.
+* Grid is inaccurate from what is selected or click while deploy ship
 * There is problem in rotating the ships.
 * Refresh will reset all the ship to the default places which not only the ship i selected to be reset.
-
+* Arrow button up is not clickable.
+* The ship will be gone when the selected grid is stacked
+* The button up and right is not consistent while input from keyboard (left key will assign right button and down key will assign up button)
+* The shots is counted while the grid selected is already attacked.
+* After win, the character cant show full 3 char in the text box.
+* The High score will not be record after rerun the game.
+* The winner word will not show up when the player win the game (sometimes).
 ## Extension of ideas
