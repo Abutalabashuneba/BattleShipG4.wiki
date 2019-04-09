@@ -12,8 +12,6 @@
 * declare all member variables at the top of a class, with static variables at very top <br/>
 ![](https://user-images.githubusercontent.com/48543827/55631913-af361900-57eb-11e9-9f57-5adcbb4e7637.PNG)
 
-## Functional issues
-
 ## List of all files
 BattleShipG4
 * bin (includes necessary files after building and store the exe file)
@@ -63,7 +61,7 @@ BattleShipG4\src\Model
 ICSharp Code Converter <br/>
 https://codeconverter.icsharpcode.net/
 
-## Bugs
+## Bugs/Functional issues
 * The selected position is different from what actually clicked.
 * There is problem in rotating the ships.
 * Refresh will reset all the ship to the default places which not only the ship i selected to be reset.
