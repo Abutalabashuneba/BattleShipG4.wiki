@@ -87,3 +87,4 @@ https://codeconverter.icsharpcode.net/
 4. Fix method such as missing x and y (SeaGrid)
 5. Download the required files from swingame
 6. Validate functionalities remain the same
+7. Fix code which is unreachable
