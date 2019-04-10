@@ -55,8 +55,6 @@ BattleShipG4\src\Model
 * Tile (knows its coordinate and state)
 * TileView (enum of TileView)
 
-## Resource not being used
-
 ## Tools for converting
 ICSharp Code Converter <br/>
 https://codeconverter.icsharpcode.net/
@@ -73,4 +71,17 @@ https://codeconverter.icsharpcode.net/
 * After win, the character cant show full 3 char in the text box.
 * The High score will not be record after rerun the game.
 * The winner word will not show up when the player win the game (sometimes).
+
 ## Extension of ideas
+
+## TODO
+* AIHardPlayer - line 175
+* Player - line 122 and line 200
+* Tile - line 24
+
+## Things to do after code conversion
+* Fix the error existed
+1. Adding class name before certain methods
+2. Fix the switch case (removing object keyword)
+3. Add in any missing documentation
+4. Fix method such as missing x and y
