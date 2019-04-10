@@ -84,6 +84,6 @@ https://codeconverter.icsharpcode.net/
 1. Adding class name before certain methods
 2. Fix the switch case (removing object keyword)
 3. Add in any missing documentation
-4. Fix method such as missing x and y
+4. Fix method such as missing x and y (SeaGrid)
 5. Download the required files from swingame
 6. Validate functionalities remain the same
