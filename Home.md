@@ -58,6 +58,7 @@ Player assign their ships on a board and face against an oppenent. Player could 
 * sink sound
 * Game start sound
 * Horrordrone sound
+* Siren sound
 
 4. A text file to store users' score
 
